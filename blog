@@ -1,0 +1,25 @@
+<html>
+    <head></head>
+    <body>
+          <img src="Seth.jpg" alt="Seth's Blog"/>
+          <input type="search" placeholder="..."/>
+          <input type="Enter Gmail" placeholder="..."/>
+          <button> Subscribe </button>
+          <h2> Learn </h2>
+          <a href="site.com">Link</a>
+          <a href="site.com">Link</a>
+          <a href="site.com">Link</a>
+          <a href="site.com">Link</a>
+          <h2> Connect </h2>
+          <a href="site.com">Link</a>
+          <a href="site.com">Link</a>
+          <h2> Best of the blog </h2>
+          <a href="site.com">Link</a>
+
+          <h2> Blog </h2>
+          <p>.....</p>
+          <a href="site.com">Link</a>
+          <a href="site.com">Link</a>
+          <a href="site.com">Link</a>
+    </body>
+</html>
